@@ -1,8 +1,8 @@
 - 第3ターム
-    - [[3rd term 1st week]]
-    - [[3rd term 2nd week]]
-    - [[3rd term 3rd week]]
-    - [[3rd term 4th week]]
+    - [[3rd term 1st week]] - Transform と Animator Controller のパラメータを同期する
+    - [[3rd term 2nd week]] - Rigidbody を同期する
+    - [[3rd term 3rd week]] - 3人以上で同時にプレイする (PhotonNetwork.LocalPlayer.ActorNumber)
+    - [[3rd term 4th week]] - PunRPC
     - [[3rd term 5th week]]
     - [[3rd term 6th week]]
 - 第4ターム
