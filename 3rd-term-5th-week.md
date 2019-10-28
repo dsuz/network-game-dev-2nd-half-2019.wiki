@@ -63,13 +63,13 @@
 
 注）イベントコードは EventData.Code プロパティ（型は byte）で受け取れるが、これが 200 以上のイベントは Photon のシステムイベントであるためハンドルしなくてよい
 
-### LoadBalancingClient.EventReceived に呼び出されるメソッドを登録する
+### PhotonNetwork.NetworkingClient.EventReceived に「呼び出されるメソッド」を登録する
 
 [ReceiveEventB.cs](https://github.com/dsuz/network-game-dev-2nd-half-2019/blob/master/Assets/Event/ReceiveEventB.cs) に実装されている。イベントを受け取るのに必要な事は以下の通り。
 
 1. ExitGames.Client.Photon.EventData 型の変数をパラメータとして受け取るメソッドを定義する
 2. 定義したメソッドを [PhotonNetwork](https://doc-api.photonengine.com/en/pun/v2/class_photon_1_1_pun_1_1_photon_network.html).NetworkingClient.EventReceived イベントに登録する
-3. イベントが Raise されると登録したメソッドが呼ばれるので、呼ばれた時の処理を実装する
+3. イベントが Raise されると「登録したメソッド」が呼ばれるので、呼ばれた時の処理を実装する
 
 注）
 
