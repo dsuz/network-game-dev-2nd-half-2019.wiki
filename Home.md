@@ -4,7 +4,7 @@
     - [[3rd term 3rd week]] - 3人以上で同時にプレイする (PhotonNetwork.LocalPlayer.ActorNumber)
     - [[3rd term 4th week]] - PunRPC
     - [[3rd term 5th week]] - Event
-    - [[3rd term 6th week]]
+    - [[3rd term 6th week]] - PunTurnManager を使ったターンベースゲームの作成
 - 第4ターム
     - [[4th term 1st week]]
     - [[4th term 2nd week]]
