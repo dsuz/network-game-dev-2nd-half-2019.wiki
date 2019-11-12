@@ -70,3 +70,10 @@ facebook 認証を実装せよ。
 9. ログインできたら、NCMB ダッシュボードからユーザー情報を確認する
    - ユーザーが追加され、facebook のメールアドレスがユーザー情報に追加されていれば期待通りに動作している
 
+## 参考
+
+- [Facebook連携 - NCMB ドキュメント](https://mbaas.nifcloud.com/doc/current/sns/facebook_unity.html)
+- [Getting Started with the Facebook Unity SDK](https://developers.facebook.com/docs/unity/gettingstarted)
+- [Facebook SDK for Unity - Examples](https://developers.facebook.com/docs/unity/examples)
+- [Facebook SDK for Unity Reference](https://developers.facebook.com/docs/unity/reference/current)
+
