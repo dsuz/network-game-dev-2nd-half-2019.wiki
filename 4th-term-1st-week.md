@@ -65,7 +65,7 @@ facebook 認証を実装せよ。
 4. メニューの Facebook > Edit Settings から Facebook App Id を設定する
 5. [7th_week_exercise.unitypackage](https://github.com/dsuz/network-game-dev-2nd-half-2019/raw/master/UnityPackages/7th_week_exercise.unitypackage) をプロジェクトにインポートする
 6. Assets/UserManagement/Facebook シーンを開き、NCMBSettings オブジェクトに Application Key, Client Key を設定する
-7. Scenes In Build の 0 版に Facebook シーンを追加し、**WebGL アプリケーションとして**ビルドする（Unity Editor, Windows Application からは facebook 認証はできない）
+7. Scenes In Build の 0 番に Facebook シーンを追加し、**WebGL アプリケーションとして**ビルドする（Unity Editor, Windows Application からは facebook 認証はできない）
 8. ビルドしたら、javascript コンソールを見ながら（Chrome の場合は Developer Console (F12) の Console に出力されている）Login with facebook ボタンをクリックする
 9. ログインできたら、NCMB ダッシュボードからユーザー情報を確認する
    - ユーザーが追加され、facebook のメールアドレスがユーザー情報に追加されていれば期待通りに動作している
@@ -76,4 +76,3 @@ facebook 認証を実装せよ。
 - [Getting Started with the Facebook Unity SDK](https://developers.facebook.com/docs/unity/gettingstarted)
 - [Facebook SDK for Unity - Examples](https://developers.facebook.com/docs/unity/examples)
 - [Facebook SDK for Unity Reference](https://developers.facebook.com/docs/unity/reference/current)
-
