@@ -23,7 +23,7 @@
 
 # Rigidbody を同期する
 
-1. [2nd_week_assets.unitypackage](https://github.com/dsuz/network-game-dev-2nd-half-2019/raw/master/2nd_week_assets.unitypackage) をダウンロード・インポートする
+1. [2nd_week_assets.unitypackage](https://github.com/dsuz/network-game-dev-2nd-half-2019/raw/master/UnityPackages/2nd_week_assets.unitypackage) をダウンロード・インポートする
 2. ビルドして実行し、ネットワークアプリケーションとして実行できることを確認する
 3. このアプリケーションは弾を発射することができる。弾を当てて挙動を確認する
 4. このプレハブは Photon Transform View ではなく、Photon Rigidbody View を使っている
